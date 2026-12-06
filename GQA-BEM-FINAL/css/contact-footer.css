@@ -1,0 +1,67 @@
+/* FAQ/contact/footer */.faq__layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}.faq__layout .section-heading{text-align:left;margin:0}.faq__item{border-bottom:1px solid #0f172a1c}.faq__item>button{display:flex;width:100%;justify-content:space-between;gap:20px;padding:21px 0;border:0;background:transparent;color:var(--color-text);text-align:left;font-size:17px;font-weight:700}.faq__item>button span{color:var(--color-blue);font-size:24px;transition:transform var(--transition)}.faq__item.is-open>button span{transform:rotate(45deg)}.faq__answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}.faq__answer p{overflow:hidden;margin:0;color:var(--color-muted);font-size:15px;line-height:1.7}.faq__item.is-open .faq__answer{grid-template-rows:1fr}.faq__item.is-open .faq__answer p{padding:0 35px 20px 0}.contact__grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.contact__content>p{max-width:470px;margin:0 0 28px;color:#ffffffb5;font-size:18px;line-height:1.7}.contact__details{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:38px;border:1px solid #ffffff20;border-radius:10px;background:#ffffff09}.contact__details span{display:block;margin-bottom:9px;color:#72cbe0;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.contact__details a,.contact__details p{margin:0;color:#fff;font-size:16px;line-height:1.6}.footer{background:#041020;color:#fff}.footer__main{display:grid;grid-template-columns:1.2fr 1.5fr 1fr 1fr;align-items:center;gap:30px;padding-block:55px}.footer__logo img{width:145px;height:60px;object-fit:contain;filter:brightness(1.15)}.footer__main>p{color:#ffffff9c;font-size:14px}.footer__main nav,.footer__social{display:flex;flex-direction:column;gap:10px}.footer__main nav a,.footer__social a{color:#ffffffb5;font-size:13px}.footer__main nav a:hover,.footer__social a:hover{color:#72cbe0}.footer__bottom{display:flex;justify-content:space-between;padding-block:18px;border-top:1px solid #ffffff1b;color:#ffffff75;font-size:12px}.footer__bottom a{color:#72cbe0}.floating-whatsapp,.floating-instagram{position:fixed;right:25px;z-index:80;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;color:#fff;font-size:28px;box-shadow:0 8px 25px #0003}.floating-whatsapp{bottom:25px;background:var(--color-wa)}.floating-instagram{right:88px;bottom:25px;background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)}
+
+/* Mapa e informações de localização */
+.contact__map {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.8fr);
+  align-items: center;
+  gap: 28px 42px;
+  margin-top: 24px;
+  padding-top: 34px;
+  border-top: 1px solid rgba(255,255,255,.14);
+}
+.contact__map-heading h3 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 600;
+  line-height: 1.05;
+}
+.contact__map-heading p {
+  margin: 0;
+  color: rgba(255,255,255,.68);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.contact__map-frame {
+  min-height: 300px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 12px;
+  background: #10283a;
+  box-shadow: 0 16px 42px rgba(0,0,0,.2);
+}
+.contact__map-frame iframe {
+  display: block;
+  width: 100%;
+  min-height: 300px;
+  border: 0;
+  filter: saturate(.88);
+}
+.contact__map-link {
+  grid-column: 2;
+  justify-self: start;
+  margin-top: -14px;
+  color: #72cbe0;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color .25s ease;
+}
+.contact__map-link:hover { color: #fff; }
+@media (max-width: 760px) {
+  .contact__map {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 12px;
+  }
+  .contact__map-frame,
+  .contact__map-frame iframe { min-height: 260px; }
+  .contact__map-link { grid-column: 1; margin-top: -6px; }
+}
+
+
+/* Logo oficial circular no rodapé, sem fundo branco na imagem. */
+.footer__logo{display:grid;place-items:center;width:82px;height:82px;border:1px solid rgba(155,234,255,.24);border-radius:50%;background:rgba(255,255,255,.04)}
+.footer__logo img{width:76px;height:76px;object-fit:contain;filter:none}

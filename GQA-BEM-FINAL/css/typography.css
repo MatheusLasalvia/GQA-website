@@ -1,0 +1,70 @@
+/* Sistema tipográfico GQA: sans-serif para leitura e interface; serifada para títulos e destaques. */
+:root {
+  --font-body: 'DM Sans', sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'DM Sans', sans-serif;
+}
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+h1, h2, h3, h4,
+.section-title,
+.video-intro__logo,
+.mobile-menu a:not(.button) {
+  font-family: var(--font-display);
+}
+.section-title,
+.intro h1,
+.hero-carousel__content h2,
+.family__content h2,
+.contact__content .section-title {
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.04;
+}
+.section-title em,
+h1 em,
+h2 em {
+  color: var(--color-cyan);
+  font-style: italic;
+  font-weight: 500;
+}
+.section-heading > p,
+.body-copy,
+.intro__content > p,
+.contact__content > p {
+  font-family: var(--font-body);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.eyebrow,
+.button,
+.header__nav a,
+.header__topbar,
+.product-card__category,
+.contact__details > div > span {
+  font-family: var(--font-ui);
+}
+.eyebrow {
+  letter-spacing: .16em;
+  font-weight: 700;
+}
+.button {
+  letter-spacing: .055em;
+}
+.mobile-menu a:not(.button) {
+  font-weight: 500;
+  letter-spacing: -.015em;
+}
+
+
+/* Hierarquia tipográfica consistente entre títulos, textos e interface. */
+:root{--font-body:'DM Sans',sans-serif;--font-display:'Cormorant Garamond',Georgia,serif;--font-ui:'DM Sans',sans-serif}
+body{font-size:16px;line-height:1.65}
+h1,h2,h3,h4,.section-title{font-family:var(--font-display);letter-spacing:-.02em}
+p,.body-copy,.section-heading>p,.contact__content>p{font-family:var(--font-body);line-height:1.75}
+button,a,.eyebrow,.button{font-family:var(--font-ui)}
